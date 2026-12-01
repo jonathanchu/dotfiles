@@ -83,6 +83,7 @@ cask "zed"
 go "golang.org/x/tools/gopls"
 
 npm "@anthropic-ai/claude-code"
+npm "@earendil-works/pi-coding-agent"
 npm "vercel"
 
 vscode "dbaeumer.vscode-eslint"
